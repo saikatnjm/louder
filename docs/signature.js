@@ -1,9 +1,9 @@
 // The maker's signature in the browser's console (DevTools). Console only: nothing on the page, nothing stored.
 (function () {
-  // `portfolio` is empty until there is one; the GitHub page stands in for it.
+  // `portfolio` is shown when set; the GitHub page stands in if it is ever emptied.
   var AUTHOR = {
     name: 'Saikat',
-    portfolio: '',
+    portfolio: 'https://saikatroy.netlify.app/',
     github: 'https://github.com/saikatnjm',
     coffee: 'https://buymeacoffee.com/njmsaikat'
   };
